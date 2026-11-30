@@ -33,10 +33,10 @@ export default function Services() {
             icon: "🎨",
         },
         {
-            title: "DevOps, Containerization & CI/CD",
+            title: "DevOps & Zero-Root CI/CD Security",
             description:
-                "Deploying reproducible multi-container environments using Docker, orchestrating monorepos with Turborepo, and setting up automated CI/CD pipelines.",
-            icon: "🐳",
+                "Hardening Linux production servers with Least Privilege (PoLP), Zero-Root GitHub Actions CI/CD pipelines, multi-project Docker orchestration, and granular SSH deploy keys.",
+            icon: "🛡️",
         },
         {
             title: "Database Architecture & Caching",

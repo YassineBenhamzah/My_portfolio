@@ -5,11 +5,12 @@ import {
     SiReact, SiNextdotjs, SiJavascript, SiTypescript, SiHtml5, SiCss3, 
     SiTailwindcss, SiVuedotjs, SiBootstrap, SiPhp, SiLaravel, SiCodeigniter,
     SiMysql, SiPostgresql, SiMongodb, SiSupabase, SiGit, SiGithub, 
-    SiGithubactions, SiVercel, SiNestjs, SiDocker, SiRedis, SiTurborepo, SiNginx
+    SiGithubactions, SiVercel, SiNestjs, SiDocker, SiRedis, SiTurborepo, SiNginx, SiLinux
 } from "react-icons/si";
 import { 
     FaDatabase, FaUsers, FaBrain, FaClock, FaLightbulb, FaComments,
-    FaShieldAlt, FaLock, FaServer, FaCogs, FaLayerGroup, FaCodeBranch
+    FaShieldAlt, FaLock, FaServer, FaCogs, FaLayerGroup, FaCodeBranch,
+    FaKey, FaUserShield
 } from "react-icons/fa";
 import { MdDashboard } from "react-icons/md";
 
@@ -64,13 +65,14 @@ export default function Skills() {
             icon: "🛠️",
             skills: [
                 { name: "Docker", icon: <SiDocker />, color: "text-blue-400" },
+                { name: "Linux Hardening", icon: <SiLinux />, color: "text-yellow-500" },
+                { name: "Zero-Root CI/CD", icon: <FaUserShield />, color: "text-emerald-400" },
+                { name: "SSH Deploy Keys", icon: <FaKey />, color: "text-amber-400" },
                 { name: "Turborepo", icon: <SiTurborepo />, color: "text-pink-500" },
                 { name: "Nginx", icon: <SiNginx />, color: "text-emerald-500" },
                 { name: "Git", icon: <SiGit />, color: "text-orange-500" },
                 { name: "GitHub Actions", icon: <SiGithubactions />, color: "text-blue-500" },
-                { name: "Vercel", icon: <SiVercel />, color: isDarkMode ? "text-white" : "text-black" },
                 { name: "CI/CD Pipelines", icon: <FaCodeBranch />, color: "text-green-400" },
-                { name: "Server Resilience", icon: <FaServer />, color: "text-cyan-400" },
             ],
             color: "from-purple-400 to-indigo-500",
             shadowColor: "shadow-purple-500/20",
@@ -83,6 +85,7 @@ export default function Skills() {
             icon: "🏛️",
             skills: [
                 { name: "Multi-Tenancy (RLS)", icon: <FaLayerGroup />, color: "text-indigo-400" },
+                { name: "Least Privilege (PoLP)", icon: <FaShieldAlt />, color: "text-green-400" },
                 { name: "Data Privacy & CNDP", icon: <FaShieldAlt />, color: "text-emerald-400" },
                 { name: "Cryptographic Audit", icon: <FaLock />, color: "text-yellow-400" },
                 { name: "Calculation Engines", icon: <FaCogs />, color: "text-cyan-400" },

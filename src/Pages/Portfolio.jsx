@@ -52,7 +52,8 @@ export default function Portfolio() {
                             <p className={`text-sm sm:text-base leading-relaxed mb-8 ${
                                 isDarkMode ? "text-gray-400" : "text-gray-600"
                             }`}>
-                                My recent journey spans engineering modular ERP and HRIS systems, high-precision calculation engines, workflow automation, and resilient multi-container Docker deployments. 
+                                My recent journey spans engineering modular ERP and HRIS systems, high-precision calculation engines, workflow automation, 
+                                and zero-root hardened production servers (PoLP, Ed25519) with multi-container Docker deployments. 
                                 I thrive on architectural scalability, data security, and delivering exceptional developer and user experiences.
                             </p>
                             <Link to="/skills"
@@ -74,7 +75,7 @@ export default function Portfolio() {
                                 { icon: "🏛️", title: "Enterprise Systems", desc: "Modular ERPs, HRIS & Multi-Tenancy" },
                                 { icon: "⚙️", title: "Backend & Engines", desc: "Laravel, NestJS & Precision Logic" },
                                 { icon: "🎨", title: "Modern Frontend", desc: "React, Next.js & Virtualized UIs" },
-                                { icon: "🐳", title: "DevOps & Cloud", desc: "Docker, Redis, Turborepo & CI/CD" },
+                                { icon: "🛡️", title: "DevOps & Zero-Root", desc: "Linux Hardening & PoLP CI/CD" },
                             ].map((service, i) => (
                                 <div key={i} className={`group p-5 rounded-2xl border transition-all duration-300 hover:-translate-y-1 hover:shadow-xl ${
                                     isDarkMode
