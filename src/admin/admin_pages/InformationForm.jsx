@@ -4,8 +4,7 @@ import axiosClient from "../../axiosClient";
 
 export default function InformationForm() {
     const { id } = useParams();
-    const [preview, setPreview] = useState(null);
-    const [errors, setErrors] = useState(null);
+    const [_errors, setErrors] = useState(null);
     const [form, setForm] = useState({
         user_id: "",
         name: "",
@@ -19,19 +18,18 @@ export default function InformationForm() {
         },
         image: null,
     });
-    // const navigate = useNavigate();
     const navigate = useNavigate();
 
-    if (id) {
-        useEffect(() => {
+    useEffect(() => {
+        if (id) {
             axiosClient
                 .get(`/informations/${id}`)
                 .then(({ data }) => {
                     setForm(data);
                 })
                 .catch(() => {});
-        }, []);
-    }
+        }
+    }, [id]);
 
     const handleSubmit = (e) => {
         e.preventDefault();

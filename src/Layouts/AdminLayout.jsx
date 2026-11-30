@@ -12,10 +12,11 @@ import { useStateContext } from "../contexts/ContextProvider";
 export default function AdminLayout() {
     const { user, token, setUser, setToken } = useStateContext();
     const navigate = useNavigate();
+    const [isOpen, setIsOpen] = useState(false); // Mobile sidebar state
+
     if (!token) {
         return <Navigate to="/login" />;
     }
-    const [isOpen, setIsOpen] = useState(false); // Mobile sidebar state
 
     const handleLogout = (e) => {
         e.preventDefault();

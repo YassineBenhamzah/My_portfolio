@@ -45,14 +45,15 @@ export default function Portfolio() {
                             <p className={`text-sm sm:text-base leading-relaxed mb-6 ${
                                 isDarkMode ? "text-gray-400" : "text-gray-600"
                             }`}>
-                                I'm a Full Stack Developer with a strong focus on creating scalable, performant, and visually stunning web applications. 
-                                From RESTful APIs with Laravel to interactive UIs with React, I bring ideas to life through clean, maintainable code.
+                                I'm a Full Stack & Enterprise Software Engineer with a strong focus on creating scalable, performant, and secure web applications. 
+                                From high-reliability backend architectures (Laravel, NestJS, PostgreSQL RLS) to interactive modern UIs (React, Next.js, TypeScript), 
+                                I turn complex business challenges into elegant, maintainable code.
                             </p>
                             <p className={`text-sm sm:text-base leading-relaxed mb-8 ${
                                 isDarkMode ? "text-gray-400" : "text-gray-600"
                             }`}>
-                                My journey has taken me through building car rental platforms, AI-powered document systems, real-time collaboration tools, 
-                                and everything in between. I thrive on solving complex problems and delivering premium user experiences.
+                                My recent journey spans engineering modular ERP and HRIS systems, high-precision calculation engines, workflow automation, and resilient multi-container Docker deployments. 
+                                I thrive on architectural scalability, data security, and delivering exceptional developer and user experiences.
                             </p>
                             <Link to="/skills"
                                 className={`inline-flex items-center gap-2 px-6 py-3 rounded-xl font-semibold text-sm transition-all duration-300 hover:scale-105 ${
@@ -70,10 +71,10 @@ export default function Portfolio() {
                         {/* Right — Services Cards */}
                         <div className="grid grid-cols-2 gap-4">
                             {[
-                                { icon: "💻", title: "Web Development", desc: "Modern full-stack applications" },
-                                { icon: "🎨", title: "UI/UX Design", desc: "Premium user interfaces" },
-                                { icon: "🔌", title: "API Development", desc: "RESTful & real-time APIs" },
-                                { icon: "🐳", title: "DevOps", desc: "Docker & CI/CD pipelines" },
+                                { icon: "🏛️", title: "Enterprise Systems", desc: "Modular ERPs, HRIS & Multi-Tenancy" },
+                                { icon: "⚙️", title: "Backend & Engines", desc: "Laravel, NestJS & Precision Logic" },
+                                { icon: "🎨", title: "Modern Frontend", desc: "React, Next.js & Virtualized UIs" },
+                                { icon: "🐳", title: "DevOps & Cloud", desc: "Docker, Redis, Turborepo & CI/CD" },
                             ].map((service, i) => (
                                 <div key={i} className={`group p-5 rounded-2xl border transition-all duration-300 hover:-translate-y-1 hover:shadow-xl ${
                                     isDarkMode

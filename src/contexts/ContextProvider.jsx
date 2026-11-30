@@ -16,19 +16,16 @@ export const ContextProvider = ({ children }) => {
     const [user, setUser] = useState({});
     const [notification, _setNotification] = useState("");
     const [token, _setToken] = useState(localStorage.getItem("ACCESS_TOKEN"));
-    const [isDarkMode, setIsDarkMode] = useState(true);
-    
-    // Load theme from localStorage on mount
-    useEffect(() => {
+    const [isDarkMode, setIsDarkMode] = useState(() => {
         const savedTheme = localStorage.getItem('theme');
         if (savedTheme) {
-            setIsDarkMode(savedTheme === 'dark');
-        } else {
-            // Check system preference
-            const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-            setIsDarkMode(prefersDark);
+            return savedTheme === 'dark';
         }
-    }, []);
+        if (typeof window !== 'undefined') {
+            return window.matchMedia('(prefers-color-scheme: dark)').matches;
+        }
+        return true;
+    });
 
     // Save theme to localStorage whenever it changes
     useEffect(() => {
@@ -74,4 +71,5 @@ export const ContextProvider = ({ children }) => {
     );
 };
 
+// eslint-disable-next-line react-refresh/only-export-components
 export const useStateContext = () => useContext(StateContext);

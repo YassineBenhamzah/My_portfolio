@@ -61,7 +61,7 @@ const featuredProjects = [
 
 export default function FeaturedProjects() {
     const { isDarkMode } = useStateContext();
-    const [hoveredId, setHoveredId] = useState(null);
+    const [_hoveredId, setHoveredId] = useState(null);
 
     return (
         <section id="featured" className="relative py-24 px-4 sm:px-6 lg:px-12">

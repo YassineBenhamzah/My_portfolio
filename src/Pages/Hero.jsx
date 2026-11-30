@@ -14,9 +14,9 @@ export default function Hero() {
     // Typing animation
     const roles = useMemo(() => [
         "Full Stack Developer",
-        "React Specialist",
-        "Laravel Expert",
-        "UI/UX Enthusiast",
+        "Enterprise Software Engineer",
+        "React & Next.js Specialist",
+        "Laravel & NestJS Architect",
     ], []);
     const [roleIndex, setRoleIndex] = useState(0);
     const [text, setText] = useState("");
@@ -173,7 +173,8 @@ export default function Hero() {
 
                         {/* CTA Buttons */}
                         <div className="animate-fade-in-up delay-400 flex flex-wrap items-center justify-center lg:justify-start gap-4 mb-8">
-                            <a href="https://drive.google.com/file/d/1pwTzyjRLTHcptCU4xa5irCPl81PspKvb/view?usp=sharing"
+                            <a href="https://drive.google.com/file/d/1pwTzyjRLTHcptCU4xa5irCPl81PspKvb
+                            /view?usp=sharing"
                                 target="_blank" rel="noreferrer"
                                 className="group px-7 py-3.5 bg-gradient-to-r from-green-500 to-emerald-600 text-white rounded-xl font-semibold text-sm shadow-lg shadow-green-500/20 hover:shadow-green-500/40 hover:scale-105 transition-all duration-300 flex items-center gap-2">
                                 <svg className="w-4 h-4 transition-transform group-hover:-translate-y-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">

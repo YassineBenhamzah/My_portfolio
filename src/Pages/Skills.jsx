@@ -5,9 +5,12 @@ import {
     SiReact, SiNextdotjs, SiJavascript, SiTypescript, SiHtml5, SiCss3, 
     SiTailwindcss, SiVuedotjs, SiBootstrap, SiPhp, SiLaravel, SiCodeigniter,
     SiMysql, SiPostgresql, SiMongodb, SiSupabase, SiGit, SiGithub, 
-    SiGithubactions, SiVercel
+    SiGithubactions, SiVercel, SiNestjs, SiDocker, SiRedis, SiTurborepo, SiNginx
 } from "react-icons/si";
-import { FaDatabase, FaUsers, FaBrain, FaClock, FaLightbulb, FaComments } from "react-icons/fa";
+import { 
+    FaDatabase, FaUsers, FaBrain, FaClock, FaLightbulb, FaComments,
+    FaShieldAlt, FaLock, FaServer, FaCogs, FaLayerGroup, FaCodeBranch
+} from "react-icons/fa";
 import { MdDashboard } from "react-icons/md";
 
 export default function Skills() {
@@ -22,11 +25,11 @@ export default function Skills() {
             skills: [
                 { name: "React.js", icon: <SiReact />, color: "text-cyan-400" },
                 { name: "Next.js", icon: <SiNextdotjs />, color: isDarkMode ? "text-white" : "text-black" },
-                { name: "JavaScript", icon: <SiJavascript />, color: "text-yellow-400" },
                 { name: "TypeScript", icon: <SiTypescript />, color: "text-blue-500" },
+                { name: "JavaScript", icon: <SiJavascript />, color: "text-yellow-400" },
+                { name: "TailwindCSS", icon: <SiTailwindcss />, color: "text-cyan-400" },
                 { name: "HTML5", icon: <SiHtml5 />, color: "text-orange-500" },
                 { name: "CSS3", icon: <SiCss3 />, color: "text-blue-400" },
-                { name: "TailwindCSS", icon: <SiTailwindcss />, color: "text-cyan-400" },
                 { name: "Vue.js", icon: <SiVuedotjs />, color: "text-green-500" },
                 { name: "Bootstrap", icon: <SiBootstrap />, color: "text-purple-500" },
             ],
@@ -37,17 +40,18 @@ export default function Skills() {
             hoverBorderColor: "rgba(34, 197, 94, 0.3)",
         },
         {
-            category: "Backend",
+            category: "Backend & APIs",
             icon: "⚙️",
             skills: [
-                { name: "PHP", icon: <SiPhp />, color: "text-indigo-400" },
                 { name: "Laravel", icon: <SiLaravel />, color: "text-red-500" },
-                { name: "CodeIgniter", icon: <SiCodeigniter />, color: "text-orange-600" },
-                { name: "MySQL", icon: <SiMysql />, color: "text-blue-500" },
+                { name: "NestJS", icon: <SiNestjs />, color: "text-red-600" },
+                { name: "PHP", icon: <SiPhp />, color: "text-indigo-400" },
                 { name: "PostgreSQL", icon: <SiPostgresql />, color: "text-blue-400" },
-                { name: "MongoDB", icon: <SiMongodb />, color: "text-green-500" },
+                { name: "MySQL", icon: <SiMysql />, color: "text-blue-500" },
+                { name: "Redis", icon: <SiRedis />, color: "text-red-500" },
+                { name: "RESTful APIs", icon: <FaDatabase />, color: "text-purple-400" },
                 { name: "Supabase", icon: <SiSupabase />, color: "text-emerald-500" },
-                { name: "REST APIs", icon: <FaDatabase />, color: "text-purple-400" },
+                { name: "CodeIgniter", icon: <SiCodeigniter />, color: "text-orange-600" },
             ],
             color: "from-cyan-400 to-blue-500",
             shadowColor: "shadow-cyan-500/20",
@@ -56,15 +60,17 @@ export default function Skills() {
             hoverBorderColor: "rgba(34, 211, 238, 0.3)",
         },
         {
-            category: "DevOps & Tools",
+            category: "DevOps & Cloud",
             icon: "🛠️",
             skills: [
+                { name: "Docker", icon: <SiDocker />, color: "text-blue-400" },
+                { name: "Turborepo", icon: <SiTurborepo />, color: "text-pink-500" },
+                { name: "Nginx", icon: <SiNginx />, color: "text-emerald-500" },
                 { name: "Git", icon: <SiGit />, color: "text-orange-500" },
-                { name: "GitHub", icon: <SiGithub />, color: isDarkMode ? "text-white" : "text-black" },
                 { name: "GitHub Actions", icon: <SiGithubactions />, color: "text-blue-500" },
                 { name: "Vercel", icon: <SiVercel />, color: isDarkMode ? "text-white" : "text-black" },
-                { name: "Agile/Scrum", icon: <MdDashboard />, color: "text-green-400" },
-                { name: "Kanban", icon: <MdDashboard />, color: "text-blue-400" },
+                { name: "CI/CD Pipelines", icon: <FaCodeBranch />, color: "text-green-400" },
+                { name: "Server Resilience", icon: <FaServer />, color: "text-cyan-400" },
             ],
             color: "from-purple-400 to-indigo-500",
             shadowColor: "shadow-purple-500/20",
@@ -73,14 +79,16 @@ export default function Skills() {
             hoverBorderColor: "rgba(168, 85, 247, 0.3)",
         },
         {
-            category: "Soft Skills",
-            icon: "💡",
+            category: "Enterprise & Architecture",
+            icon: "🏛️",
             skills: [
-                { name: "Teamwork", icon: <FaUsers />, color: "text-blue-400" },
-                { name: "Problem Solving", icon: <FaBrain />, color: "text-purple-400" },
-                { name: "Time Management", icon: <FaClock />, color: "text-green-400" },
-                { name: "Adaptability", icon: <FaLightbulb />, color: "text-yellow-400" },
-                { name: "Communication", icon: <FaComments />, color: "text-cyan-400" },
+                { name: "Multi-Tenancy (RLS)", icon: <FaLayerGroup />, color: "text-indigo-400" },
+                { name: "Data Privacy & CNDP", icon: <FaShieldAlt />, color: "text-emerald-400" },
+                { name: "Cryptographic Audit", icon: <FaLock />, color: "text-yellow-400" },
+                { name: "Calculation Engines", icon: <FaCogs />, color: "text-cyan-400" },
+                { name: "Clean Architecture", icon: <FaBrain />, color: "text-purple-400" },
+                { name: "RBAC Access Control", icon: <FaUsers />, color: "text-blue-400" },
+                { name: "Agile / Scrum", icon: <MdDashboard />, color: "text-green-400" },
             ],
             color: "from-amber-400 to-orange-500",
             shadowColor: "shadow-amber-500/20",
@@ -133,8 +141,8 @@ export default function Skills() {
                     <p className={`text-xl max-w-3xl mx-auto leading-relaxed ${
                         isDarkMode ? 'text-gray-300' : 'text-gray-700'
                     }`}>
-                        Full Stack Developer specialized in building scalable
-                        web applications with modern technologies
+                        Full Stack & Enterprise Software Engineer specialized in building
+                        scalable architectures, high-performance web applications, and secure systems.
                     </p>
                 </div>
 

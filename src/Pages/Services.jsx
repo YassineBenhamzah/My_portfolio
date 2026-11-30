@@ -9,45 +9,39 @@ export default function Services() {
     
     const services = [
         {
-            title: "Web Development",
+            title: "Enterprise ERP & SaaS Solutions",
             description:
-                "Building high-performance web applications using Laravel, React.js, and MySQL with modern best practices.",
-            icon: "💻",
+                "Architecting modular, multi-tenant enterprise platforms with role-based access control, PostgreSQL Row Level Security (RLS), and high scalability.",
+            icon: "🏛️",
         },
         {
-            title: "Full-Stack Development",
+            title: "Full-Stack Web Development",
             description:
-                "Creating dynamic and scalable web applications with expertise in both front-end and back-end development.",
+                "Engineering end-to-end web applications combining robust backend services (Laravel, NestJS) with reactive modern frontends (React, Next.js, TypeScript).",
             icon: "🚀",
         },
         {
-            title: "API Development & Integration",
+            title: "Precision Business Engines & APIs",
             description:
-                "Creating RESTful APIs and integrating third-party services like payment gateways, SMS, and VoIP solutions.",
-            icon: "🔌",
+                "Developing deterministic calculation engines (financial rules, payroll, complex business logic) and high-performance RESTful APIs.",
+            icon: "⚙️",
         },
         {
-            title: "UI/UX Design & Frontend Development",
+            title: "UI/UX & High-Performance Frontends",
             description:
-                "Designing responsive and interactive user interfaces using modern frameworks and best practices.",
+                "Building fluid, accessible user interfaces with virtualized data tables, interactive animations, and responsive dark/light theme systems.",
             icon: "🎨",
         },
         {
-            title: "Custom CRM Development",
+            title: "DevOps, Containerization & CI/CD",
             description:
-                "Designing and developing customer relationship management (CRM) systems tailored to business needs using Laravel and React.js.",
-            icon: "📊",
+                "Deploying reproducible multi-container environments using Docker, orchestrating monorepos with Turborepo, and setting up automated CI/CD pipelines.",
+            icon: "🐳",
         },
         {
-            title: "E-Commerce Solutions",
+            title: "Database Architecture & Caching",
             description:
-                "Developing secure and scalable e-commerce platforms using Laravel, MocCommerce, or Shopify integrations.",
-            icon: "🛒",
-        },
-        {
-            title: "Database Design & Optimization",
-            description:
-                "Designing scalable and optimized database structures using MySQL, improving performance and data management.",
+                "Designing optimized schema models in PostgreSQL & MySQL, implementing in-memory caching with Redis, and ensuring strict data privacy and audit trails.",
             icon: "🗄️",
         },
     ];
