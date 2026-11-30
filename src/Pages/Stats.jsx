@@ -2,9 +2,9 @@ import React from "react";
 
 export default function Stats() {
   const stats = [
-    { label: "Projects Completed", value: 12 },
-    { label: "Frameworks Used", value: 5 },
-    { label: "Years of Experience", value: 3 },
+    { label: "Projects Completed", value: 27 },
+    { label: "Technologies Used", value: 18 },
+    { label: "Years of Experience", value: 4 },
   ];
 
   return (

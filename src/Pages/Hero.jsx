@@ -45,7 +45,7 @@ export default function Hero() {
     // Animated counters
     const [counts, setCounts] = useState({ projects: 0, tech: 0, years: 0 });
     useEffect(() => {
-        const targets = { projects: 19, tech: 12, years: 4 };
+        const targets = { projects: 27, tech: 18, years: 4 };
         const duration = 2000;
         const steps = 60;
         const interval = duration / steps;
