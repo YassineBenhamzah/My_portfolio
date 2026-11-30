@@ -13,10 +13,10 @@ export default function Hero() {
 
     // Typing animation
     const roles = useMemo(() => [
-        "Full Stack Developer",
-        "Enterprise Software Engineer",
+        "Senior Full Stack Engineer",
+        "Enterprise Software Architect",
         "React & Next.js Specialist",
-        "Laravel & NestJS Architect",
+        "Laravel & NestJS Expert",
     ], []);
     const [roleIndex, setRoleIndex] = useState(0);
     const [text, setText] = useState("");
@@ -147,10 +147,12 @@ export default function Hero() {
                         <h1 className={`animate-fade-in-up delay-100 text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight mb-4 ${
                             isDarkMode ? "text-white" : "text-gray-900"
                         }`}>
-                            {userInformations.title || "Hello"}, I'm{" "}
+                            {(userInformations.title && !userInformations.title.toLowerCase().includes("web developer"))
+                                ? userInformations.title
+                                : "Senior Full Stack Engineer"}, I'm{" "}
                             <br className="hidden sm:block" />
                             <span className="gradient-text-green">
-                                {userInformations.name || "Yassine"}
+                                {userInformations.name || "Yassine Benhamzah"}
                             </span>
                         </h1>
 
@@ -168,7 +170,11 @@ export default function Hero() {
                         <p className={`animate-fade-in-up delay-300 text-sm sm:text-base lg:text-lg leading-relaxed max-w-lg mx-auto lg:mx-0 mb-8 ${
                             isDarkMode ? "text-gray-400" : "text-gray-600"
                         }`}>
-                            {userInformations.description || "Building modern, scalable web applications with passion and precision."}
+                            {userInformations.description
+                                ? userInformations.description
+                                    .replace(/Full Stack Developer/gi, "Senior Full Stack & Enterprise Engineer")
+                                    .replace(/Web Developer/gi, "Senior Software Engineer")
+                                : "Senior Full Stack & Enterprise Engineer skilled in Laravel, NestJS, React, Next.js, and Docker. Architecting scalable, high-performance web systems with robust security and precision."}
                         </p>
 
                         {/* CTA Buttons */}

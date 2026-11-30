@@ -12,9 +12,9 @@ export default function Portfolio() {
     return (
         <div className={isDarkMode ? "bg-gray-950" : "bg-gray-50"}>
             <SEO
-                title="Yassine Benhamzah - Full Stack Developer"
-                description="Full Stack Developer specializing in React, Laravel, and modern web technologies. View my projects and get in touch."
-                keywords="portfolio, web developer, react, laravel, full stack, frontend, backend"
+                title="Yassine Benhamzah - Senior Full Stack Engineer"
+                description="Senior Full Stack Engineer specializing in React, Next.js, Laravel, NestJS, and modern scalable architectures. View my projects and get in touch."
+                keywords="portfolio, software engineer, full stack engineer, react, nextjs, laravel, nestjs, enterprise systems"
             />
 
             {/* Hero Section */}
